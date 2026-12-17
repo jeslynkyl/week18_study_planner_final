@@ -7,7 +7,6 @@
 Study Planner is a Flutter app where a student signs up, plans study tasks by subject, ticks them off, and watches their progress on a calendar and a weekly Progress screen. It started as my Week 2 Figma design and was built up from the Week 14 static UI.
 
 **Original design (Figma):** [Initial Figma Design for Study Planner App] (https://www.figma.com/design/11ieEFUinWBRwzd6DJOigf/Week-2-Activity?node-id=0-1&p=f&t=UFV1u4VOQb7zKuSw-0)
-**Earlier weeks:** [Week 14](https://github.com/jeslynkyl/week14_flutter_static_ui) · Week 15 `week15_flutter_navigations_forms`
 
 ## What the app does
 
